@@ -1,0 +1,35 @@
+{
+  "name": "antigravity-zhcn",
+  "version": "1.0.0",
+  "description": "Google Antigravity 官方客户端全自动中文汉化与智能维护系统 (Auto-updater & Zero-latency I18N patcher)",
+  "main": "updater/index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node updater/index.js",
+    "test": "node tests/test-suite.js",
+    "status": "node updater/index.js --status",
+    "patch": "node updater/index.js --no-launch",
+    "force": "node updater/index.js --force",
+    "restore": "node updater/index.js --restore",
+    "shortcut": "powershell -ExecutionPolicy Bypass -File launcher/create-desktop-shortcut.ps1"
+  },
+  "keywords": [
+    "antigravity",
+    "i18n",
+    "zh-cn",
+    "chinese",
+    "localization",
+    "electron",
+    "deepmind",
+    "google"
+  ],
+  "author": "AntigravityZhcn Contributors",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@electron/asar": "^4.3.0"
+  }
+}
