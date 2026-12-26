@@ -1,0 +1,23 @@
+# 永远不要提交本机应用、备份、账户配置、用户词表和测试运行记录。
+/build/
+/tmp/
+/out/
+**/YiBan-data/
+**/logs/
+**/backups/
+**/config/
+*.asar
+*.asar.*
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+*.new
+*.zip
+.env*
+*.user
+.vs/
+node_modules/
+Thumbs.db
+Desktop.ini
